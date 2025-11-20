@@ -23,7 +23,7 @@ const App = () => {
   const [power, setPower] = usePersistentState('power', true); // Is the device on?
   const [stage, setStage] = usePersistentState('stage', 'egg'); // Current lifecycle stage (egg, chick)
   const [age, setAge] = usePersistentState('age', 0); // Pet's age in game ticks
-  const [coins, setCoins] = usePersistentState('coins', 50); // In-game currency
+  const [coins, setCoins] = usePersistentState('coins', 1000); // In-game currency
   const [isSick, setIsSick] = usePersistentState('isSick', false); // Is the pet sick?
   const [stats, setStats] = usePersistentState('stats', { hunger: 50, hygiene: 100, happiness: 50, energy: 100 }); // Pet's core stats
   const [poops, setPoops] = usePersistentState('poops', []); // Array of poop objects on screen

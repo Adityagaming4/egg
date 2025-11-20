@@ -57,8 +57,8 @@ const KitchenScene = ({ FOOD_ITEMS, foodIndex, setFoodIndex, consumeItem }) => (
         {/* Pet and table sprites */}
         <div className="flex-1 relative flex items-center justify-center z-20 w-full h-full pointer-events-none">
             {/* Pet sprite, slightly scaled and positioned */}
-            <div id="pet-sprite" className="transition-all duration-1000 ease-in-out z-40 relative" style={{ marginBottom: '30px', transform: 'scale(1.2)' }}>
-                <PixelSprite data={SPRITES.chickIdle} scale={5} />
+            <div id="pet-sprite" className="transition-all duration-1000 ease-in-out z-40 relative" style={{ marginBottom: '100px', transform: 'scale(1.2)' }}>
+                <PixelSprite data={SPRITES.chickIdle} scale={3} />
             </div>
             {/* Table sprite */}
             <div className="absolute bottom-0 z-10"><PixelSprite data={SPRITES.table} scale={6} /></div>
